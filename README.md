@@ -13,6 +13,8 @@
 
 <h3 align="center"><a href="https://rxguard-9lj1.vercel.app/"><b>Live Demo →</b></a></h3>
 
+<p align="center">📖 Case study: <a href="https://abrarshuvo.github.io/rxguard.html">RxGuard — Abrar Zamil</a></p>
+
 <p align="center">
   <i>A stateless, privacy-first web app that reads a prescription and a lab report together, catches drug-vs-lab conflicts, and turns both into a plain-language daily plan.</i>
 </p>
